@@ -38,7 +38,7 @@ Create Boolean Var for the state
 
 ![image](https://github.com/user-attachments/assets/d0467635-961e-423b-8e59-17eb33303953)
 
-Make sure boolean is true for transition
+Set the logic to allow the transition when IsWalking == true
 
 ![image](https://github.com/user-attachments/assets/378c3c6d-e625-402c-ba1f-ca6e3cbdba86)
 
