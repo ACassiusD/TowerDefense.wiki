@@ -18,15 +18,15 @@ Double Click open state machine
 
 ![image](https://github.com/user-attachments/assets/1b06a3f9-6c46-4099-9bcc-bfc353551fca)
 
-Add state for each animation you want
+Add state for each animation you want, I created 2, walkingState and idleState
 
 ![image](https://github.com/user-attachments/assets/79e05ab4-fc1f-4018-802d-73d3177ed088)
 
-Double Click the state, drag in the animation (Do this for all states)
+Double Click the state, drag in the animation to use for that state (Do this for all states)
 
 ![image](https://github.com/user-attachments/assets/c717cd90-f238-4bbc-97e9-ec60c4582c20)
 
-Create Transition
+Create the transitions between state
 
 ![image](https://github.com/user-attachments/assets/fc8601e6-5121-4d0d-95fd-c55ea46c3869)
 
@@ -38,7 +38,7 @@ Create Boolean Var for the state
 
 ![image](https://github.com/user-attachments/assets/d0467635-961e-423b-8e59-17eb33303953)
 
-Set the logic to allow the transition when IsWalking == true
+Set the logic to allow the transition (in this example when IsWalking == true)
 
 ![image](https://github.com/user-attachments/assets/378c3c6d-e625-402c-ba1f-ca6e3cbdba86)
 
