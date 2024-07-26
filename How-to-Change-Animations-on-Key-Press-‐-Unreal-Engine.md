@@ -10,7 +10,7 @@ Open the animation blueprint, in the AnimGraph, add a state machine.
 
 ![image](https://github.com/user-attachments/assets/113f5e4f-f680-443a-a67f-92ad6e1c048c)
 
-Connect
+Connect the state machine to the results node of the output Animation
 
 ![image](https://github.com/user-attachments/assets/4e436936-2a33-460e-a065-0ca0b14b7a79)
 
