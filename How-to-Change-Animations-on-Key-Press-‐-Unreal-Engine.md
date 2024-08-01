@@ -56,7 +56,14 @@ Select the skeletal mesh and add the animation blueprint
 
 ![image](https://github.com/user-attachments/assets/82a9d664-3d02-4c16-b9c5-02e10690c81a)
 
+Select the skeletal mesh and add the Mesh
 
+![image](https://github.com/user-attachments/assets/d094904e-cdba-4b0a-8a1d-4ab130be81f4)
+
+Now if you place the actor into the scene, you should see the mesh and animation working properly.
+To update the animation, add logic to the actors blueprint, reference the animation blueprint and update the variable that relates to that animation transition. (i.e. set isWalking = true)
+
+![image](https://github.com/user-attachments/assets/ffd16ab7-d07f-4c57-bb53-dec9b94b8f89)
 
 
 
