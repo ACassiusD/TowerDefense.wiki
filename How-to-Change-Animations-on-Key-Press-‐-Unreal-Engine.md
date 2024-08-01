@@ -42,4 +42,21 @@ Set the logic to allow the transition (in this example when IsWalking == true)
 
 ![image](https://github.com/user-attachments/assets/378c3c6d-e625-402c-ba1f-ca6e3cbdba86)
 
+Now we can add the animation blueprint to a actor blueprint and modify its state machine variables with key presses
+
+Create an actor blueprint 
+
+![image](https://github.com/user-attachments/assets/0cd7a6dc-6a84-43a3-aa18-7bc797d10686)
+
+Add a Skeletal Mesh
+ 
+![image](https://github.com/user-attachments/assets/8097c8e8-c37b-4af1-aec4-0ec59645e7e6)
+
+Select the skeletal mesh and add the animation blueprint 
+
+![image](https://github.com/user-attachments/assets/82a9d664-3d02-4c16-b9c5-02e10690c81a)
+
+
+
+
 
