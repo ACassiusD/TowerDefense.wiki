@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/9a3aaa7a-67fa-4aac-a16e-a3203be1000d)
+step 2 find the project folder name copy it into your folder finder open a second folder finder and get ready for step 3
