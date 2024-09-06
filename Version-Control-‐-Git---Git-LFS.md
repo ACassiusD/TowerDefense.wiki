@@ -1,7 +1,20 @@
+## Dummy Alert 
+TL;DR - This helps us work together on the same project. Create different "checkpoints" of that central projects that only we work on, then merge that checkpoint back into the central project when we finished adding our fancy new feature.
+
+## Tech We use
 * **Git** is a popular version control system used by small teams. It's lightweight, easy to set up, and works well for code-based assets (like Blueprints, C++, etc.).
 
 * **Git LFS** is an extension that handles large binary files (e.g., .uasset, .umap files) efficiently, which is essential for Unreal Engine projects since maps and assets can be quite large.
 
+## Why we use it
 Git + Git LFS is great for small teams already familiar with Git, with lightweight setup and good for code-heavy projects. It works well with services like GitHub or GitLab.
 
-TL;DR - This helps us work together on the same project. Create different "checkpoints" of that central projects that only we work on, then merge that checkpoint back into the central project when we finished adding our fancy new feature.
+
+## Why Git + Git LFS and not Perforce (The other common version control solution)
+* Perforce Requires setup and sometimes a dedicated server.
+* Learning curve, especially for teams used to Git.
+* Can be costly, though they offer free licenses for small teams so shouldn't matter to us
+
+## Cons to Git + Git LFS 
+* Not as robust for binary file merging (conflicts with .umap or .uasset can be tricky). <- I hope this doesn't fuck us 
+* Can require setup and discipline to avoid issues with large files
