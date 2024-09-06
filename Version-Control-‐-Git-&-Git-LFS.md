@@ -4,7 +4,7 @@ TL;DR - This helps us work together on the same _central_ Unreal project. Create
 ## Tech We use
 * **Git** is a popular version control system used by small teams. It's lightweight, easy to set up, and works well for code-based assets (like Blueprints, C++, etc.).
 
-* **Git LFS** is an extension that handles large binary files (e.g., .uasset, .umap files) efficiently, which is essential for Unreal Engine projects since maps and assets can be quite large.
+* **Git LFS** is an extension that handles large binary files (e.g., .uasset, .umap files) efficiently, which is essential for Unreal Engine projects since maps and assets can be quite large. Traditional Git repositories are optimized for handling text files (like source code) and are inefficient at storing large binary files so we use this.
 
 ## Why we use it
 Git + Git LFS is great for small teams already familiar with Git, with lightweight setup and good for code-heavy projects. It works well with services like GitHub or GitLab.
