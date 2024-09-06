@@ -1,5 +1,5 @@
 ## Dummy Alert 
-TL;DR - This helps us work together on the same _central _unreal project. Create different "checkpoints" of that central projects that only we work on, then merge that checkpoint back into the central project when we finished adding our fancy new feature so the whole team can get it.
+TL;DR - This helps us work together on the same _central_ unreal project. Create different "checkpoints" of that central projects that only we work on, then merge that checkpoint back into the central project when we finished adding our fancy new feature so the whole team can get it.
 
 ## Tech We use
 * **Git** is a popular version control system used by small teams. It's lightweight, easy to set up, and works well for code-based assets (like Blueprints, C++, etc.).
